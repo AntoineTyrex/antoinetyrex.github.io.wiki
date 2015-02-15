@@ -3,6 +3,9 @@
 Welcome to the hubpress.io wiki! you can find links to wiki pages on the side. 
 
 Essentials:
+
 * https://github.com/HubPress/hubpress.io/wiki/Getting-Started[Getting Started with HubPress]
+
 * https://github.com/HubPress/hubpress.io/wiki/Posts[Creating, Saving, and (Un)Publishing Posts]
+
 * https://github.com/HubPress/hubpress.io/wiki/Recommended-Practices[Recommended Practices for Writing in AsciiDoc]
